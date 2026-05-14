@@ -1,0 +1,165 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+% The preceding line is only needed to identify funding in the first footnote. If that is unneeded, please comment it out.
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage{float}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+\begin{document}
+
+\title{Analysis of Managing the Social Influence of Public Figures on Social Media \\
+}
+
+\author{
+\IEEEauthorblockN{Hsiao-Ting Tseng}
+\IEEEauthorblockA{
+\textit{National Central University} \\
+httseng@mgt.ncu.edu.tw
+}
+\and
+\IEEEauthorblockN{Chia-Lun Lo}
+\IEEEauthorblockA{
+\textit{Fooyin University} \\
+allenlo.tw@gmail.com
+}
+\and
+\IEEEauthorblockN{Ting-Ann Shih}
+\IEEEauthorblockA{
+\textit{National Central University} \\
+stephenlove52@gmail.com
+}
+}
+
+\maketitle
+
+\begin{abstract}
+This study analyzes the experiments performed in "Managing the Social Influence of Public Figures on Social Media" by authors Hsiao-Ting Tseng, Chia-Lun Lo, and Ting-Ann Shih. The influence of a public figure’s personal branding grows immensely when investing resources into social media advertising. This study investigates the patterns and guidelines that make social media advertising effective. Fan pages are also analyzed using clustering to find the most influential clusters. The study aims to provide insight on what social media investors can focus on to improve outreach and public branding. 
+\end{abstract}
+
+\begin{IEEEkeywords}
+Personal branding, social advertising, social influence management, clustering
+\end{IEEEkeywords}
+
+\section{Introduction}
+Social media has transformed from a recreational use to a retail model called social commerce which influences the decisions in personal branding for influential figures. The model of promoting products and services on Facebook has translated to political advertising by leveraging a personal brand to gain support through social media engagement. The goal of this study is to gain insight on what aspects of social media and personal branding are the most influential politically by implementing machine learning techniques. 
+
+\section{Methodology}
+\subsection{Data Collection}
+The study used the Meta Ad Library Report as an initial dataset. To build the dataset, politicians that participated in elections and managed fan pages were focused on. To compare candidates that maintained a social media presence to politicians that did not, the authors compared the winners and losers of their initial dataset to the Central Election Commission database. The dataset was comprised of 20 distinct attributes as well as the various types of interactions from media consumers.
+
+\subsection{Data Preprocessing}
+The data consisted of political fan pages as well as current advertisements and deleted accounts. These features were removed from the dataset to prevent bias and overfitting. Missing values were handled with imputation to make the data complete. Boosted posts are posts that show up repeatedly and to handle this, the authors combined them into a single data entry with a count of how many times they showed up. 
+
+\subsection{Data Analysis}
+Data analysis was executed using clustering and the K-means algorithm since this method was shown to be effective on high-dimensional data about customers and advertising. 
+
+\section{Results}
+
+\subsection{Advertisement Segmentation}
+The first experiment yielded three different segments about the advertising data. Segment 1 was the most common type with 25,842 advertisements having the lowest average money spent, shortest delivery period, and least number of regions. Segment 2 were advertisements that had link titles but no captions or descriptions and had the highest average impressions, marking it as the most influential out of the three types. Segment 3 advertisements contained link captions, descriptions, and titles. They also had the longest average delivery period but the least average number of delivery platforms.
+
+When considering the customer base’s age and region, the study revealed that targeting younger audiences with better advertising would broaden their audience and chances at winning an election.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{advertising-segments.png}
+    \caption{Distribution of advertising segmentsin each cluster of fan pages.}
+    \label{fig:placeholder}
+\end{figure}
+
+\subsection{Boosted Posts}
+Boosted posts also generated a greater response from the audience since they garnered more impressions overall. Boosted posts in Segment 2 were the most effective as they had the least money spent on the actual advertisement but the most money spent on getting impressions for more audiences and regions.
+
+\subsection{Performance Outcomes}
+The final results indicated that fan pages with higher spending and total advertisement and disclaimers had more social influence on Facebook especially when the profile had a verified badge. Focusing on personal branding and corporate advertising was proved to be an effective method for garnering attention and an influential campaign. This study contributed to the research in social advertising and aided in giving insight to organizations about how they can adapt their strategies.
+
+\section{Related Work}
+\subsection{Personal Branding on Social Media}
+Several studies and considerable research has been done on “personal branding” introduced by Peters in 1997 (Peters, 1997). This term involves image building, positioning, and assessment explored by brand positioning factors in offline and online areas (Shafiee et al., 2020). The intersection of personal branding and advertising had more to be discovered in the realm of social media.
+
+\subsection{Social Influence Management}
+Many researchers have highlighted the use of social media to shape relationships and map how influence spreads from users with the growth of social networking sites. As proven by Zheng et al., users can influence their friends or anyone they have added online either explicitly or implicitly, by sharing content. Studies have also focused on maximizing influence in social networks to give insight to where the most influential nodes are within the network (Kempe, 2003, Wang et al., 2018). While these studies primarily focused on identifying the most influential groups or individuals, figuring out how to become an “influencer” or have significance in a social network has yet to be explored. As argued by Rios et al., influencers play a vital role in the functioning specific social networks known as communities of practice. This methodology filtered influencers who contributed to the network as well as identifying categorical influencers on microtext-based social media (Quan et al.)
+
+A stronger outreach to target audiences is the main advantage of social networking sites for advertisers. With social networking and building an influencer brand, advertisers can penetrate different subnetworks within the more extensive social network. Many influence maximization models focus mainly on using graph theory however the properties of messages exchanged between nodes has been overlooked.
+
+\subsection{Machine learning in social media}
+Machine learning has garnered considerable research in various industries and can be divided into reinforcement learning, supervised learning, and unsupervised learning applying distinct methods to different scenarios and tasks.
+
+Reinforcement learning is best for sequential scenarios, formulating effective action policies to achieve goals spanning video game development, medical diagnosis, and several other influence maximization problems in social networks (Mnih et al., 2015, Pineau et al., 2009, Zhao et al. 2011). Supervised learning has been applied to classification and regression problems resulting in prediction and pattern recognition models. These methods have been applied for cancer classification, stock price prediction, and several other fields of study (Ressom et al., 2001, Tsai and Wang, 2009). The final type, unsupervised learning, has been used to discover patterns in input data, clustering the different types of customers which offers potential in social commerce. Further exploration of machine learning applied in personal social marketing is addressed by this paper.
+
+In personal social commerce, products and services can be promoted through social media by tailoring content to be engaging to their target audience. Harnessing social media has been a strategy utilized by politicians and election studies to analyze the influence and possible outcomes of their advertising efforts. Machine learning has been applied in this sector previously to make informed conclusions about election strategies.
+
+One influential study was used on an expansive dataset of Twitter messages to correlate political perspectives with frequent sentiment-associated words (Brendan, et al. 2010). In this study, the role that Twitter plays in political deliberation was confirmed to show accurate reflections of users’ political sentiments. Another large scale machine-learning framework introduced by Marco and Popescu in 2011 designed a large-scale classification of social media users categorized by dimensions of interest.
+
+The study focused on gathering and studying Facebook fanpages for Taiwanese politicians. These methods were used due to being publicly accessible and having several interactions from fans and users.
+
+\section{Conclusions}
+\subsection{Conclusions and Contributions}
+Political figures establishing a social media presence has become increasingly evident in its importance. Being able to convey messages through platforms available to various groups of users allows for politicians to gain more meaningful interactions and feedback. By utilizing social media, direct communications with users and showcasing political stances online, politicians are able to better instill trust and leadership abilities to potential voters.
+
+This study provided a general guideline to investing on one’s social media page. It identified effective advertising patterns based on spending and regions reached as well as where influence is emphasized. More precise investments can be made by following the guidelines resulting from this study by spending more on boosted posts and platform verification to prove authenticity.
+
+This study’s findings contribute to research about machine learning and social influencing techniques. Using the analysis of the social network and classification techniques, this research provides a valuable guideline for those looking to invest in their personal branding online, specifically in the political sector. Political figures interested in maintaining a personal brand can benefit from this study by adapting their current strategy to one that involves the methods mentioned to maximize their influence in the network.
+
+\subsection{Limitations and Future Work}
+Some limitations include data accessibility, since certain information is restricted for certain fan pages meaning that the data mining techniques may need to catch a more complete picture in the future. Implementing sentiment analysis is also another limitation since even interactions from people that do not like the politician can be considered.
+
+Ultimately, this research delved into the domain of politics and how social media personalities influence this sector. The results may vary across different fields however, to gain a more comprehensive understanding, exploring personal branding in other fields would be a great contribution to research.
+
+\section{References}
+
+\begin{enumerate}
+
+\item M. Khedher, "Personal Branding Phenomenon," \textit{Int. J. Inf. Bus. Manage.}, vol. 6, no. 2, pp. 29--40, 2014.
+
+\item C. Kim and S. U. Yang, "Like, comment, and share on Facebook: How each behavior differs," \textit{Public Relat. Rev.}, vol. 43, no. 2, pp. 441--449, 2017.
+
+\item B. R. Kiran et al., "Deep Reinforcement Learning for Autonomous Driving: A Survey," \textit{IEEE Trans. Intell. Transp. Syst.}, vol. 23, no. 6, pp. 4909--4926, 2022.
+
+\item A. S. Krishen, Y. K. Dwivedi, N. Bindu, and K. S. Kumar, "A broad overview of interactive digital marketing: A bibliometric network analysis," \textit{J. Bus. Res.}, vol. 131, pp. 183--195, 2021.
+
+\item L. I. Labrecque, E. Markos, and G. R. Milne, "Online Personal Branding: Processes, Challenges, and Implications," \textit{J. Interact. Market.}, vol. 25, no. 1, pp. 37--50, 2011.
+
+\item M. Lalancette and V. Raynauld, "The power of the political image: Justin Trudeau, Instagram, and celebrity politics," \textit{Amer. Behav. Scientist}, vol. 63, no. 7, pp. 888--924, 2019.
+
+\item H. Li et al., "PIANO: Influence Maximization Meets Deep Reinforcement Learning," \textit{IEEE Trans. Comput. Soc. Syst.}, 2022.
+
+\item H. F. Li et al., "Improving rail network velocity: A machine learning approach to predictive maintenance," \textit{Transp. Res. Part C: Emerg. Technol.}, vol. 45, pp. 17--26, 2014.
+
+\item M. Pennacchiotti and A.-M. Popescu, "Democrats, republicans and starbucks afficionados: user classification in twitter," in \textit{Proc. 17th ACM SIGKDD Int. Conf. Knowl. Discovery Data Mining (KDD '11)}, 2011, pp. 430--438.
+
+\item V. Mnih et al., "Human-level control through deep reinforcement learning," \textit{Nature}, vol. 518, no. 7540, pp. 529--533, 2015.
+
+\item T. Peters, "The Brand Called You," \textit{Fast Company}, 1997. [Online]. Available: \url{https://www.fastcompany.com/28905/brand-called-you}
+
+\item T. T. Quan, D. T. Mai, and T. D. Tran, "CID: Categorical Influencer Detection on microtext-based social media," \textit{Online Inf. Rev.}, 2020.
+
+\item D. Rangarajan, B. D. Gelb, and A. Vandaveer, "Strategic personal branding—And how it pays off," \textit{Bus. Horizons}, vol. 60, no. 5, pp. 657--666, 2017.
+
+\item H. W. Ressom et al., "Classification algorithms for phenotype prediction in genomics and proteomics," \textit{Front. Biosci.-Landmark}, vol. 13, pp. 691--708, 2008.
+
+\item G. A. Susto et al., "Machine Learning for Predictive Maintenance: A Multiple Classifier Approach," \textit{IEEE Trans. Ind. Informat.}, vol. 11, no. 3, pp. 812--820, 2015.
+
+\item D. Trehan and R. Sharma, "Assessing advertisement quality on C2C social commerce platforms: an information quality approach using text mining," \textit{Online Inf. Rev.}, 2020.
+
+\item C. F. Tsai and S. P. Wang, "Stock price forecasting by hybrid machine learning techniques," in \textit{Proc. Int. MultiConf. Eng. Comput. Scientists}, 2009.
+
+\item F. Wang et al., "Maximizing positive influence in competitive social networks: A trust-based solution," \textit{Inf. Sci.}, vol. 546, pp. 559--572, 2021.
+
+\item K. Zhang, H. Du, and M. W. Feldman, "Maximizing influence in a social network: Improved results using a genetic algorithm," \textit{Physica A: Stat. Mech. Appl.}, vol. 478, pp. 20--30, 2017.
+
+\item Y. F. Zhao et al., "Reinforcement Learning Strategies for Clinical Trials in Nonsmall Cell Lung Cancer," \textit{Biometrics}, vol. 67, no. 4, pp. 1422--1433, 2011.
+
+\item X. Zheng, Y. Zhong, D. Zeng, and F. Y. Wang, "Social influence and spread dynamics in social networks," \textit{Front. Comput. Sci.}, vol. 6, no. 5, pp. 611--620, 2012.
+\end{enumerate}
+
+\section{Supplementary Material}
+
+
+\end{document}
